@@ -1,0 +1,15 @@
+{
+  "input": "input.mp4",
+  "outputs": [
+    "clip_5s.mp4",
+    "vertical_1080x1920.mp4",
+    "audio.mp3",
+    "preview_compressed.mp4"
+  ],
+  "workflow": [
+    "trim",
+    "vertical resize/pad",
+    "audio extraction",
+    "compression"
+  ]
+}

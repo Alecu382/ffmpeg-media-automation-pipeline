@@ -1,15 +1,286 @@
 {
-  "input": "input.mp4",
-  "outputs": [
-    "clip_5s.mp4",
-    "vertical_1080x1920.mp4",
-    "audio.mp3",
-    "preview_compressed.mp4"
-  ],
-  "workflow": [
-    "trim",
-    "vertical resize/pad",
+  "project": "ffmpeg-media-automation-pipeline",
+  "run_status": "PASS",
+  "executed_on": {
+    "termux_detected": true,
+    "android_version": "16",
+    "device_model": "SM-A546B",
+    "python": "3.14.6",
+    "platform": "Android-16-aarch64-64bit",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "video_encoder": "libx264",
+  "caption_mode": "burned-in subtitles",
+  "capabilities_demonstrated": [
+    "clean cuts",
+    "audio loudness normalization",
+    "pause / mistake section removal",
+    "B-roll insertion",
+    "video transitions + audio crossfade",
+    "captions / subtitles",
+    "audio/video timing correction",
+    "1080x1920 Shorts / Reels / TikTok export",
+    "YouTube-ready 1080p export",
     "audio extraction",
-    "compression"
+    "compressed client preview"
+  ],
+  "outputs": [
+    {
+      "file": "output/clean_cut.mp4",
+      "bytes": 2456740,
+      "sha256": "6a659fa66f3eb0c58b005b25134009108865fb61862202bad7d4570f6b8cadc1",
+      "duration_seconds": 7.0,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "7.000000",
+          "size": "2456740"
+        }
+      }
+    },
+    {
+      "file": "output/mistakes_removed.mp4",
+      "bytes": 3132242,
+      "sha256": "35490449282142b6248cb0fd858502cfc2fd702475eb414c5f4b99ef02bf65aa",
+      "duration_seconds": 9.0,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "9.000000",
+          "size": "3132242"
+        }
+      }
+    },
+    {
+      "file": "output/broll_insert.mp4",
+      "bytes": 2841653,
+      "sha256": "35c20dc274d03d8b62a8dd4a115e969a02cb7552d5f89b33da04ad90cfb01b23",
+      "duration_seconds": 10.0,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "10.000000",
+          "size": "2841653"
+        }
+      }
+    },
+    {
+      "file": "output/transition.mp4",
+      "bytes": 1278039,
+      "sha256": "f09261733c30932dea61d6cd441417f7234834528970982ce9a3bf9f0d141e94",
+      "duration_seconds": 7.266,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "7.266016",
+          "size": "1278039"
+        }
+      }
+    },
+    {
+      "file": "output/captioned.mp4",
+      "bytes": 4317214,
+      "sha256": "0a3a57ab97a871edad41e4251bb2cc6d4630d2de354079ccbc4604c7aed433ab",
+      "duration_seconds": 12.0,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "12.000000",
+          "size": "4317214"
+        }
+      }
+    },
+    {
+      "file": "output/audio_synced.mp4",
+      "bytes": 3186645,
+      "sha256": "9d374a410c5f3def874d87808fd2b5aa26c050c9ebbcdd28c747dde5e7978be0",
+      "duration_seconds": 8.067,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "8.066667",
+          "size": "3186645"
+        }
+      }
+    },
+    {
+      "file": "output/vertical_1080x1920.mp4",
+      "bytes": 1060237,
+      "sha256": "48d957f8bbc27440870ebc2a2358c21ed4758bd3d7ab200ecffa6b27ba893e6d",
+      "duration_seconds": 6.0,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "6.000000",
+          "size": "1060237"
+        }
+      }
+    },
+    {
+      "file": "output/youtube_1080p.mp4",
+      "bytes": 6082090,
+      "sha256": "acabaf3f2773e205c31013941ac5009d53081492b04aa5e5751c2e0ee4fe03ed",
+      "duration_seconds": 12.1,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "12.100000",
+          "size": "6082090"
+        }
+      }
+    },
+    {
+      "file": "output/audio.mp3",
+      "bytes": 289876,
+      "sha256": "87f77748d8f104df694767ca6626e0b7722c16f29f91a296fda2e0a7c610afb0"
+    },
+    {
+      "file": "output/preview_compressed.mp4",
+      "bytes": 706715,
+      "sha256": "d548714a959e5f4ec48dfe1dae262d6333b37d21ecd80b648fbf9e824f282e80",
+      "duration_seconds": 12.01,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 640,
+            "height": 360
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "12.010000",
+          "size": "706715"
+        }
+      }
+    }
   ]
 }

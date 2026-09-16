@@ -2,3 +2,5 @@ source/
 output/
 __pycache__/
 *.pyc
+*.pyo
+portfolio_run.log

@@ -4,7 +4,7 @@ Verified Python + FFmpeg media automation workflow executed directly in Termux o
 
 ## Verified environment
 
-- Samsung SM-A546B
+- Android phone (Termux)
 - Android 16
 - Python 3.14.6
 - FFmpeg 8.1.2

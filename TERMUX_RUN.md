@@ -4,7 +4,7 @@
 
 ## Environment
 
-- Device: `SM-A546B`
+- Device: Android phone (Termux)
 - Android: `16`
 - Python: `3.14.6`
 - FFmpeg: `ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers`
